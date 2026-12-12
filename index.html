@@ -3,36 +3,39 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Comercial Anthony</title>
+  <title>Inicio - Comercial Anthony</title>
   <link rel="icon" href="img/logo.jpg">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="css/estilos.css?v=3">
+  <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
 
-  <!-- ENCABEZADO -->
+  <!-- ENCABEZADO Y MENÚ -->
   <header>
-    <div class="logo">
+    <a class="logo" href="index.html">
       <img src="img/logo.jpg" alt="Logo Comercial Anthony">
       <h1>Comercial Anthony</h1>
-    </div>
+    </a>
     <nav>
-      <a href="#inicio">Inicio</a>
-      <a href="#hogar">Artículos de Hogar</a>
-      <a href="#libreria">Librería</a>
-      <a href="#promociones">Promociones</a>
-      <a href="#historia">Historia</a>
-      <a href="#opiniones">Opiniones</a>
-      <a href="#api">API</a>
-      <a href="data/productos.json" target="_blank">JSON</a>
+      <a href="index.html" class="activo">Inicio</a>
+      <div class="submenu">
+        <a href="hogar.html">Productos ▾</a>
+        <div class="submenu-opciones">
+          <a href="hogar.html">Artículos de Hogar</a>
+          <a href="libreria.html">Artículos de Librería</a>
+        </div>
+      </div>
+      <a href="promociones.html">Promociones</a>
+      <a href="historia.html">Historia</a>
+      <a href="opiniones.html">Opiniones</a>
+      <a href="api.html">API</a>
     </nav>
   </header>
 
-  <!-- INICIO: foto del local y ubicación -->
-  <section id="inicio">
+  <!-- INICIO: carátula con la foto del local y la ubicación -->
+  <section>
     <h2>Bienvenidos a Comercial Anthony</h2>
     <p>Útiles escolares, papelería, suministros de oficina y artículos para el hogar en Santa Clara, Pastaza.</p>
-
     <div class="inicio-contenido">
       <div class="foto-local">
         <img src="img/portada.jpg" alt="Foto del local Comercial Anthony">
@@ -47,60 +50,11 @@
     </div>
   </section>
 
-  <!-- PRODUCTOS DE HOGAR -->
-  <section id="hogar">
-    <h2>Artículos de Hogar</h2>
-    <div id="lista-hogar"></div>
-  </section>
-
-  <!-- PRODUCTOS DE LIBRERÍA -->
-  <section id="libreria">
-    <h2>Artículos de Librería y Oficina</h2>
-    <div id="lista-libreria"></div>
-  </section>
-
-  <!-- PROMOCIONES -->
-  <section id="promociones">
-    <h2>Promociones</h2>
-    <div class="promo-afiche">
-      <img src="img/promos/promo-inicio-clases.jpg" alt="Afiche de promociones de inicio de clases">
-      <img src="img/promos/promo-horario.jpg" alt="Afiche de horario en temporada escolar">
-    </div>
-    <h3>Productos en oferta</h3>
-    <div class="productos" id="lista-ofertas"></div>
-  </section>
-
-  <!-- API: productos de cocina y hogar desde DummyJSON -->
-  <section id="api">
-    <h2>Más artículos de cocina y hogar (API)</h2>
-    <p>Esta sección consume la API pública <a href="https://dummyjson.com/docs/products" target="_blank">DummyJSON</a>, que devuelve productos en formato JSON. Son artículos de muestra de proveedores que podemos pedir bajo encargo.</p>
-    <div class="botones-api">
-      <button onclick="cargarApi('kitchen-accessories')">Accesorios de cocina</button>
-      <button onclick="cargarApi('home-decoration')">Decoración del hogar</button>
-      <button onclick="cargarApi('furniture')">Muebles</button>
-    </div>
-    <p id="estado-api"></p>
-    <div class="productos" id="lista-api"></div>
-  </section>
-
-  <!-- HISTORIA -->
-  <section id="historia">
-    <h2>Historia de la Tienda</h2>
-    <div class="historia-contenido">
-      <img src="img/dueno.jpg" alt="Javier Ayerve, dueño de Comercial Anthony" onerror="this.src='img/logo.jpg'">
-      <div>
-        <h3>Javier Ayerve - Propietario</h3>
-        <p>Comercial Anthony nació en Santa Clara como un negocio familiar, con la idea de que las familias del cantón no tuvieran que viajar hasta Puyo para comprar los útiles escolares de sus hijos.</p>
-        <p>Don Javier empezó con una vitrina de cuadernos, lápices y útiles escolares. El nombre del local es en honor a su hijo Anthony. Con el tiempo los clientes pidieron también ollas, táperes y artículos de limpieza, y así el negocio fue creciendo.</p>
-        <p>Hoy la tienda ofrece útiles escolares, papelería, suministros de oficina y artículos para el hogar, trabajando con marcas como Norma, Pelikan, Oster, Umco y Rey Plast.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- OPINIONES -->
-  <section id="opiniones">
-    <h2>Opiniones de nuestros clientes</h2>
-    <div class="opiniones" id="lista-opiniones"></div>
+  <!-- PRODUCTOS DESTACADOS -->
+  <section>
+    <h2>Productos destacados</h2>
+    <div class="productos" id="lista-destacados"></div>
+    <p class="ver-mas"><a href="hogar.html">Ver artículos de hogar</a> · <a href="libreria.html">Ver artículos de librería</a></p>
   </section>
 
   <!-- PIE DE PÁGINA -->
@@ -115,6 +69,6 @@
     <p class="copy">© 2026 Comercial Anthony - Santa Clara, Pastaza</p>
   </footer>
 
-  <script src="js/app.js?v=3"></script>
+  <script src="js/productos.js"></script>
 </body>
 </html>

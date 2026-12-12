@@ -29,6 +29,8 @@ header {
   display: flex;
   align-items: center;
   gap: 10px;
+  color: white;
+  text-decoration: none;
 }
 
 .logo img {
@@ -50,8 +52,43 @@ nav a {
   padding: 5px 0;
 }
 
-nav a:hover {
+nav a:hover,
+nav a.activo {
   color: #facc15;
+}
+
+/* Submenú de Productos */
+.submenu {
+  position: relative;
+  display: inline-block;
+}
+
+.submenu-opciones {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: white;
+  border-radius: 5px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  min-width: 200px;
+  z-index: 10;
+}
+
+.submenu:hover .submenu-opciones {
+  display: block;
+}
+
+.submenu-opciones a {
+  display: block;
+  color: #1e3a8a;
+  padding: 10px 15px;
+  margin: 0;
+}
+
+.submenu-opciones a:hover {
+  background-color: #eef2ff;
+  color: #1e3a8a;
 }
 
 /* Secciones */
@@ -193,6 +230,34 @@ section h3 {
   background-color: #facc15;
   color: #1e3a8a;
 }
+
+.ver-mas {
+  text-align: center;
+  margin-top: 15px;
+}
+
+/* Redes sociales en Promociones */
+.redes-contacto {
+  flex: 1;
+}
+
+.red {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  font-size: 18px;
+}
+
+.red i {
+  margin-right: 8px;
+}
+
+.facebook { background-color: #1877f2; }
+.instagram { background-color: #d6249f; }
+.whatsapp { background-color: #25d366; }
 
 /* Promociones */
 .promo-afiche {

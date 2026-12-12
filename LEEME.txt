@@ -5,23 +5,31 @@ Cómo abrirla
 - Recomendado: abrir la carpeta en VS Code y usar la extensión "Live Server" (clic derecho en index.html > Open with Live Server).
 - Publicado en: https://ronnyayerve.github.io/comercial-anthony/
 
-Estructura
-  index.html              Página principal (una sola página con todas las secciones)
-  css/estilos.css         Estilos
-  js/app.js               Carga los productos y opiniones desde los JSON con fetch()
-  data/productos.json     Productos, precios, categorías y promociones (JSON propio)
-  data/opiniones.json     Opiniones de clientes (nombre, foto, comentario)
-  img/                    Logo, portada, fotos de productos y afiches de promociones
+Estructura (una página HTML por cada opción del menú)
+  index.html              Inicio: carátula con foto del local, ubicación (Google Maps) y productos destacados
+  hogar.html              Productos de hogar clasificados: Cocina, Muebles y organización, Electrodomésticos, Aseo y limpieza
+  libreria.html           Productos de librería clasificados: Cuadernos, Útiles escolares, Oficina, Mandiles
+  promociones.html        Promociones, dirección con Google Maps y redes sociales
+  historia.html           Historia de la tienda con la foto del dueño
+  opiniones.html          Opiniones de clientes (nombre, foto y comentario)
+  api.html                Consumo de la API pública DummyJSON
+  css/estilos.css         Un solo archivo de estilos para todas las páginas
+  js/productos.js         Lee data/productos.json y muestra los productos
+  js/opiniones.js         Lee data/opiniones.json y muestra las opiniones
+  js/api.js               Consume la API DummyJSON
+  data/productos.json     Productos, precios y categorías (archivo JSON propio)
+  data/opiniones.json     Opiniones de clientes
+  img/                    Logo, foto del local, productos y afiches
 
 Requisitos de la tarea
-  1. Carátula de la tienda ................ Inicio: foto del local y ubicación (Google Maps)
-  2. Menú y productos clasificados ........ Hogar (Cocina, Muebles, Electrodomésticos, Aseo) y Librería (Cuadernos, Útiles, Oficina, Mandiles), tarjetas con foto, descripción y precio
-  3. Historia con foto del dueño ......... sección Historia
-  4. Promociones, Google Maps y redes .... Promociones / mapa en Inicio / íconos Facebook, Instagram, WhatsApp
-  5. API y JSON .......................... API pública DummyJSON (sección "API") + data/productos.json y data/opiniones.json
-  6-7. Opiniones con nombre, foto y comentario ... sección Opiniones
+  1. Index con la carátula de la tienda .... index.html
+  2. Menú con productos clasificados ....... Productos > Artículos de Hogar / Artículos de Librería (tarjetas con foto, descripción y precio)
+  3. Historia con foto del dueño ........... historia.html
+  4. Promociones, Google Maps y 3 redes .... promociones.html (y mapa también en index.html)
+  5. Enlace y consumo de API / JSON ........ api.html (DummyJSON) + data/productos.json
+  6-7. Opiniones con nombre, foto y comentario ... opiniones.html
 
 Pendiente de completar
 - Foto del dueño: guardar la foto como img/dueno.jpg (mientras no exista se muestran las iniciales "JA").
-- Enlace de Instagram: en index.html, buscar "instagram.com/" y poner la cuenta real.
+- Enlace de Instagram: en todos los .html, buscar "instagram.com/" y poner la cuenta real.
 - Precios: son referenciales; se cambian en data/productos.json.
