@@ -7,8 +7,8 @@ Cómo abrirla
 
 Estructura (una página HTML por cada opción del menú)
   index.html              Inicio: carátula con foto del local, ubicación (Google Maps) y productos destacados
-  hogar.html              Productos de hogar clasificados: Cocina, Muebles y organización, Electrodomésticos
-  libreria.html           Productos de librería clasificados: Cuadernos, Útiles escolares, Oficina, Mandiles
+  hogar.html              Productos de hogar clasificados: Cocina, Muebles y organización, Electrodomésticos, Jardín
+  libreria.html           Productos de librería clasificados: Cuadernos, Útiles escolares, Mochilas, Oficina, Mandiles
   promociones.html        Promociones, dirección con Google Maps y redes sociales
   historia.html           Historia de la tienda con la foto del dueño
   opiniones.html          Opiniones de clientes (nombre, foto y comentario)

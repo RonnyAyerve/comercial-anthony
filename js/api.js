@@ -19,7 +19,7 @@ fetch("https://open.er-api.com/v6/latest/USD")
   });
 
 // 2. Lectura de los productos desde el archivo JSON
-fetch("data/productos.json")
+fetch("data/productos.json?v=6")
   .then(respuesta => respuesta.json())
   .then(datos => {
     productos = datos.productos;

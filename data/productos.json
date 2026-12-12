@@ -42,6 +42,30 @@
       "imagen": "img/productos/colores-pelikan-norma.jpg"
     },
     {
+      "id": "CA-101",
+      "slug": "cartucheras",
+      "nombre": "Cartucheras y estuches",
+      "descripcion": "Estuches escolares de varios diseños, exhibidos en vitrina",
+      "precio": 3.5,
+      "precioAntes": null,
+      "seccion": "libreria",
+      "categoria": "Útiles escolares",
+      "marca": "Varias",
+      "imagen": "img/productos/cartucheras.jpg"
+    },
+    {
+      "id": "CA-100",
+      "slug": "mochilas",
+      "nombre": "Mochilas escolares",
+      "descripcion": "Varios modelos y tamaños, para niños y jóvenes",
+      "precio": 18.0,
+      "precioAntes": null,
+      "seccion": "libreria",
+      "categoria": "Mochilas",
+      "marca": "Varias",
+      "imagen": "img/productos/mochilas.jpg"
+    },
+    {
       "id": "CA-004",
       "slug": "carpetas-colgantes",
       "nombre": "Carpetas colgantes",
@@ -234,6 +258,102 @@
       "imagen": "img/productos/coladores.jpg"
     },
     {
+      "id": "CA-102",
+      "slug": "cazo-umco",
+      "nombre": "Cazo con tapa Umco",
+      "descripcion": "Ideal para hervir leche o preparar salsas",
+      "precio": 9.5,
+      "precioAntes": null,
+      "seccion": "hogar",
+      "categoria": "Cocina",
+      "marca": "Umco",
+      "imagen": "img/productos/cazo-umco.jpg"
+    },
+    {
+      "id": "CA-103",
+      "slug": "repostero-ingles",
+      "nombre": "Repostero Inglés",
+      "descripcion": "Juego de recipientes redondos con tapa verde",
+      "precio": 9.9,
+      "precioAntes": null,
+      "seccion": "hogar",
+      "categoria": "Cocina",
+      "marca": "Rey Plast",
+      "imagen": "img/productos/repostero-ingles.jpg"
+    },
+    {
+      "id": "CA-104",
+      "slug": "organizador-rey",
+      "nombre": "Organizador rectangular con tapa",
+      "descripcion": "Para guardar cubiertos o utensilios",
+      "precio": 6.75,
+      "precioAntes": null,
+      "seccion": "hogar",
+      "categoria": "Cocina",
+      "marca": "Rey Plast",
+      "imagen": "img/productos/organizador-rey.jpg"
+    },
+    {
+      "id": "CA-105",
+      "slug": "organizador-lavanda",
+      "nombre": "Organizador Lavanda",
+      "descripcion": "Recipiente rectangular con tapa lila",
+      "precio": 7.25,
+      "precioAntes": null,
+      "seccion": "hogar",
+      "categoria": "Cocina",
+      "marca": "Casa Pica",
+      "imagen": "img/productos/organizador-lavanda.jpg"
+    },
+    {
+      "id": "CA-106",
+      "slug": "jarra-tropical",
+      "nombre": "Jarra tropical con mezclador",
+      "descripcion": "2,5 litros, con agitador incorporado",
+      "precio": 7.9,
+      "precioAntes": null,
+      "seccion": "hogar",
+      "categoria": "Cocina",
+      "marca": "Basa Hogar",
+      "imagen": "img/productos/jarra-tropical.jpg"
+    },
+    {
+      "id": "CA-107",
+      "slug": "asadera-tramontina",
+      "nombre": "Asadera con grilla",
+      "descripcion": "Bandeja antiadherente con rejilla para hornear",
+      "precio": 32.0,
+      "precioAntes": 36.0,
+      "seccion": "hogar",
+      "categoria": "Cocina",
+      "marca": "Tramontina",
+      "imagen": "img/productos/asadera-tramontina.jpg"
+    },
+    {
+      "id": "CA-108",
+      "slug": "taza-hello-summer",
+      "nombre": "Taza Hello Summer",
+      "descripcion": "Taza plástica con diseño frutal",
+      "precio": 1.5,
+      "precioAntes": null,
+      "seccion": "hogar",
+      "categoria": "Cocina",
+      "marca": "Varias",
+      "imagen": "img/productos/taza-hello-summer.jpg"
+    },
+    {
+      "id": "CA-109",
+      "slug": "olla-gourmet-umco",
+      "nombre": "Olla Gourmet granito",
+      "descripcion": "Acabado granito con asas tipo madera",
+      "precio": 38.0,
+      "precioAntes": null,
+      "seccion": "hogar",
+      "categoria": "Cocina",
+      "marca": "Umco",
+      "imagen": "img/productos/olla-gourmet-umco.jpg"
+    },
+    {
       "id": "CA-024",
       "slug": "taburetes",
       "nombre": "Taburetes plásticos",
@@ -294,6 +414,18 @@
       "imagen": "img/productos/cesto-ropa.jpg"
     },
     {
+      "id": "CA-110",
+      "slug": "cesto-lila",
+      "nombre": "Cesto para ropa lila",
+      "descripcion": "Alto y ventilado, de plástico resistente",
+      "precio": 11.5,
+      "precioAntes": null,
+      "seccion": "hogar",
+      "categoria": "Muebles y organización",
+      "marca": "Casa Pica",
+      "imagen": "img/productos/cesto-lila.jpg"
+    },
+    {
       "id": "CA-029",
       "slug": "cocinetas",
       "nombre": "Cocineta 4 quemadores",
@@ -328,6 +460,42 @@
       "categoria": "Electrodomésticos",
       "marca": "Oster",
       "imagen": "img/productos/plancha-oster.jpg"
+    },
+    {
+      "id": "CA-111",
+      "slug": "macetero-rectangular",
+      "nombre": "Macetero rectangular",
+      "descripcion": "Para ventanas y balcones, con protección UV",
+      "precio": 8.5,
+      "precioAntes": null,
+      "seccion": "hogar",
+      "categoria": "Jardín",
+      "marca": "Casa Pica",
+      "imagen": "img/productos/macetero-rectangular.jpg"
+    },
+    {
+      "id": "CA-112",
+      "slug": "macetero-madeira",
+      "nombre": "Macetero Madeira",
+      "descripcion": "Diseño tipo barril de madera",
+      "precio": 12.0,
+      "precioAntes": null,
+      "seccion": "hogar",
+      "categoria": "Jardín",
+      "marca": "Casa Pica",
+      "imagen": "img/productos/macetero-madeira.jpg"
+    },
+    {
+      "id": "CA-113",
+      "slug": "macetero-deco",
+      "nombre": "Macetero Deco",
+      "descripcion": "Con canales de drenaje, color gris",
+      "precio": 10.5,
+      "precioAntes": null,
+      "seccion": "hogar",
+      "categoria": "Jardín",
+      "marca": "Casa Pica",
+      "imagen": "img/productos/macetero-deco.jpg"
     }
   ],
   "promociones": [

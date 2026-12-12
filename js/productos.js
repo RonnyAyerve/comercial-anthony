@@ -45,7 +45,7 @@ function mostrarPorCategoria(productos, seccion) {
 }
 
 // Consumo del archivo JSON
-fetch("data/productos.json")
+fetch("data/productos.json?v=6")
   .then(respuesta => respuesta.json())
   .then(datos => {
     let productos = datos.productos;
