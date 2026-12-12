@@ -259,6 +259,29 @@ section h3 {
 .messenger { background-color: #0084ff; }
 .whatsapp { background-color: #25d366; }
 
+/* Tabla de feriados (API) */
+.tabla-feriados {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.tabla-feriados th {
+  background-color: #1e3a8a;
+  color: white;
+  padding: 10px;
+  text-align: left;
+}
+
+.tabla-feriados td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.tabla-feriados tr.pasado {
+  color: #999;
+}
+
 /* Promociones */
 .promo-afiche {
   display: flex;

@@ -32,16 +32,22 @@
     </nav>
   </header>
 
+  <!-- API: feriados de Ecuador desde Nager.Date -->
   <section>
-    <h2>Consumo de API: artículos de cocina y hogar</h2>
-    <p>Esta sección consume la API pública <a href="https://dummyjson.com/docs/products" target="_blank">DummyJSON</a>, que devuelve productos en formato JSON. Los productos de nuestra tienda también se cargan desde un archivo JSON propio: <a href="data/productos.json" target="_blank">data/productos.json</a>. Son artículos de muestra de proveedores que podemos pedir bajo encargo (se muestran sin imágenes; las fotos del sitio son solo las de nuestro local).</p>
+    <h2>Consumo de API: feriados en Ecuador</h2>
+    <p>Esta sección consume la API pública <a href="https://date.nager.at" target="_blank">Nager.Date</a>, que devuelve los feriados nacionales en formato JSON. En los feriados nuestro horario puede cambiar; consúltanos por WhatsApp antes de venir.</p>
+    <p>Los productos de nuestra tienda se cargan desde un archivo JSON propio: <a href="data/productos.json" target="_blank">data/productos.json</a>.</p>
     <div class="botones-api">
-      <button onclick="cargarApi('kitchen-accessories')">Accesorios de cocina</button>
-      <button onclick="cargarApi('home-decoration')">Decoración del hogar</button>
-      <button onclick="cargarApi('furniture')">Muebles</button>
+      <button onclick="cargarFeriados(2026)">Feriados 2026</button>
+      <button onclick="cargarFeriados(2027)">Feriados 2027</button>
     </div>
     <p id="estado-api"></p>
-    <div class="productos" id="lista-api"></div>
+    <table class="tabla-feriados">
+      <thead>
+        <tr><th>Fecha</th><th>Feriado</th><th>Estado</th></tr>
+      </thead>
+      <tbody id="lista-feriados"></tbody>
+    </table>
   </section>
 
   <!-- PIE DE PÁGINA -->

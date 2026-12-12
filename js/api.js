@@ -1,26 +1,32 @@
-// api.js - Consumo de la API pública DummyJSON (productos de cocina y hogar)
+// api.js - Consumo de la API pública Nager.Date (feriados de Ecuador)
 // Se usa en: api.html
 
-function cargarApi(categoria) {
-  document.getElementById("estado-api").textContent = "Cargando productos desde la API...";
-  document.getElementById("lista-api").innerHTML = "";
+function cargarFeriados(anio) {
+  document.getElementById("estado-api").textContent = "Cargando feriados desde la API...";
+  document.getElementById("lista-feriados").innerHTML = "";
 
-  fetch("https://dummyjson.com/products/category/" + categoria)
+  fetch("https://date.nager.at/api/v3/PublicHolidays/" + anio + "/EC")
     .then(respuesta => respuesta.json())
-    .then(datos => {
+    .then(feriados => {
+      let hoy = new Date();
       let html = "";
-      datos.products.forEach(producto => {
+
+      feriados.forEach(feriado => {
+        let fecha = new Date(feriado.date + "T12:00:00");
+        let fechaTexto = fecha.toLocaleDateString("es-EC", { weekday: "long", day: "numeric", month: "long" });
+        let estado = fecha < hoy ? "Ya pasó" : "Próximo";
+
         html += `
-          <div class="tarjeta">
-            <h4>${producto.title}</h4>
-            <p>Marca: ${producto.brand || "Genérica"}</p>
-            <p>Calificación: ${producto.rating} ★ · Stock: ${producto.stock}</p>
-            <div class="precio">$${producto.price.toFixed(2)}</div>
-          </div>
+          <tr class="${fecha < hoy ? "pasado" : ""}">
+            <td>${fechaTexto}</td>
+            <td>${feriado.localName}</td>
+            <td>${estado}</td>
+          </tr>
         `;
       });
-      document.getElementById("estado-api").textContent = datos.products.length + " productos encontrados en la API.";
-      document.getElementById("lista-api").innerHTML = html;
+
+      document.getElementById("estado-api").textContent = feriados.length + " feriados en Ecuador para el año " + anio + ".";
+      document.getElementById("lista-feriados").innerHTML = html;
     })
     .catch(error => {
       console.log("Error con la API:", error);
@@ -28,5 +34,5 @@ function cargarApi(categoria) {
     });
 }
 
-// Al abrir la página se cargan los accesorios de cocina
-cargarApi("kitchen-accessories");
+// Al abrir la página se cargan los feriados del año actual
+cargarFeriados(new Date().getFullYear());
