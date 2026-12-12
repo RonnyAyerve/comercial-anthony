@@ -1,0 +1,44 @@
+[
+  {
+    "nombre": "María Fernanda Guevara",
+    "foto": "https://randomuser.me/api/portraits/women/44.jpg",
+    "estrellas": 5,
+    "comentario": "Compré toda la lista escolar de mis dos hijos en un solo lugar. Los cuadernos son de buena calidad y me atendieron muy rápido.",
+    "fecha": "2026-09-02"
+  },
+  {
+    "nombre": "Luis Andrés Santi",
+    "foto": "https://randomuser.me/api/portraits/men/32.jpg",
+    "estrellas": 5,
+    "comentario": "La plancha Oster que llevé funciona perfecto y estaba en promoción. Don Javier explica todo con paciencia.",
+    "fecha": "2026-10-15"
+  },
+  {
+    "nombre": "Carmen Tanguila",
+    "foto": "https://randomuser.me/api/portraits/women/68.jpg",
+    "estrellas": 4,
+    "comentario": "Buenos precios en ollas y táperes. Me gustaría que tengan más colores, pero la atención es excelente.",
+    "fecha": "2026-08-21"
+  },
+  {
+    "nombre": "Jorge Vargas",
+    "foto": "https://randomuser.me/api/portraits/men/75.jpg",
+    "estrellas": 5,
+    "comentario": "Siempre encuentro los textos de inglés y los mandiles para el colegio. Abren todos los días y eso ayuda mucho.",
+    "fecha": "2026-09-10"
+  },
+  {
+    "nombre": "Daniela Grefa",
+    "foto": "https://randomuser.me/api/portraits/women/12.jpg",
+    "estrellas": 5,
+    "comentario": "Le compré el carrito 3 en 1 a mi bebé y llegó en caja sellada. Muy amables y con buenos precios.",
+    "fecha": "2026-11-03"
+  },
+  {
+    "nombre": "Pedro Shiguango",
+    "foto": "https://randomuser.me/api/portraits/men/41.jpg",
+    "estrellas": 4,
+    "comentario": "Variedad en artículos de limpieza y plásticos. Ideal para surtir la casa sin ir hasta Puyo.",
+    "fecha": "2026-07-28"
+  }
+]

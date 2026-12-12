@@ -1,0 +1,28 @@
+COMERCIAL ANTHONY - Aplicación web informativa
+=============================================
+
+Cómo abrirla
+- Recomendado: abrir la carpeta en VS Code y usar la extensión "Live Server" (clic derecho en index.html > Open with Live Server).
+- También funciona con doble clic en index.html: si el navegador bloquea la lectura de los JSON, el sitio usa la copia js/datos-respaldo.js.
+
+Estructura
+  index.html              Página principal (todas las secciones)
+  css/estilos.css         Estilos
+  js/app.js               Lógica: carga de JSON, API, filtros, paginación (sin base de datos)
+  js/datos-respaldo.js    Copia de los JSON (solo si fetch falla con file://)
+  data/productos.json     Productos, precios, categorías y promociones (JSON propio)
+  data/opiniones.json     Opiniones de clientes (nombre, foto, comentario)
+  img/                    Logo, portada, fotos de productos y afiches de promociones
+
+Requisitos de la tarea
+  1. Carátula de la tienda ................ sección Inicio
+  2. Menú y productos por categoría ....... Artículos de Hogar / Librería y Oficina (tarjetas con foto, descripción y precio)
+  3. Historia con foto del dueño ......... sección Historia
+  4. Promociones, Google Maps y redes .... Promociones / Ubicación (mapa) / íconos Facebook, Instagram, WhatsApp
+  5. Consumo de API y JSON ............... Libros (API): Open Library + data/productos.json y data/opiniones.json
+  6-7. Opiniones con nombre, foto y comentario ... sección Opiniones
+
+Pendiente de completar
+- Foto del dueño: guardar la foto como img/dueno.jpg (mientras no exista se muestran las iniciales "JA").
+- Enlace de Instagram: en js/app.js, buscar "instagram.com/" y poner la cuenta real.
+- Precios: son referenciales; se cambian en data/productos.json (y en js/datos-respaldo.js si se usa doble clic).
