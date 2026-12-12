@@ -25,11 +25,10 @@ Requisitos de la tarea
   1. Index con la carátula de la tienda .... index.html
   2. Menú con productos clasificados ....... Productos > Artículos de Hogar / Artículos de Librería (tarjetas con foto, descripción y precio)
   3. Historia con foto del dueño ........... historia.html
-  4. Promociones, Google Maps y 3 redes .... promociones.html (y mapa también en index.html)
+  4. Promociones, Google Maps y 3 redes .... promociones.html: Facebook, Messenger y WhatsApp (y mapa también en index.html)
   5. Enlace y consumo de API / JSON ........ api.html (DummyJSON) + data/productos.json
   6-7. Opiniones con nombre, foto y comentario ... opiniones.html
 
 Pendiente de completar
-- Foto del dueño: guardar la foto como img/dueno.jpg (mientras no exista se muestran las iniciales "JA").
-- Enlace de Instagram: en todos los .html, buscar "instagram.com/" y poner la cuenta real.
 - Precios: son referenciales; se cambian en data/productos.json.
+- Historia: revisar y corregir el texto con los datos reales en historia.html.
