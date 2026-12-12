@@ -78,54 +78,6 @@
       "imagen": "img/productos/mandil-azul.jpg"
     },
     {
-      "id": "CA-007",
-      "slug": "texto-cultural",
-      "nombre": "Educación Cultural y Artística",
-      "descripcion": "Textos de 1.º de bachillerato a 10.º EGB",
-      "precio": 12.0,
-      "precioAntes": null,
-      "seccion": "libreria",
-      "categoria": "Textos escolares",
-      "marca": "Maya · Canela",
-      "imagen": "img/productos/texto-cultural.jpg"
-    },
-    {
-      "id": "CA-008",
-      "slug": "i-speak",
-      "nombre": "Inglés I Speak 8, 9 y 10",
-      "descripcion": "Texto con plataforma e-learning",
-      "precio": 18.0,
-      "precioAntes": null,
-      "seccion": "libreria",
-      "categoria": "Textos escolares",
-      "marca": "Sophia",
-      "imagen": "img/productos/i-speak.jpg"
-    },
-    {
-      "id": "CA-009",
-      "slug": "agil-mente",
-      "nombre": "Ágil Mente 5, 6 y 7",
-      "descripcion": "Colección Un mundo de lectores · incluye libro digital",
-      "precio": 15.0,
-      "precioAntes": null,
-      "seccion": "libreria",
-      "categoria": "Textos escolares",
-      "marca": "That Book",
-      "imagen": "img/productos/agil-mente.jpg"
-    },
-    {
-      "id": "CA-010",
-      "slug": "vamos-a-leer",
-      "nombre": "Vamos a leer · DibujArte",
-      "descripcion": "Lectura, escritura y arte para educación básica",
-      "precio": 9.5,
-      "precioAntes": null,
-      "seccion": "libreria",
-      "categoria": "Textos escolares",
-      "marca": "Prolipa",
-      "imagen": "img/productos/vamos-a-leer.jpg"
-    },
-    {
       "id": "CA-011",
       "slug": "taperes-lila",
       "nombre": "Táperes Lila Lavanda x3",
@@ -436,30 +388,6 @@
       "categoria": "Aseo y limpieza",
       "marca": "Varias",
       "imagen": "img/productos/atomizador.jpg"
-    },
-    {
-      "id": "CA-037",
-      "slug": "carrito-3en1",
-      "nombre": "Carrito montable 3 en 1",
-      "descripcion": "Coche paseador, andadera y montable",
-      "precio": 69.9,
-      "precioAntes": 79.9,
-      "seccion": "hogar",
-      "categoria": "Juguetes",
-      "marca": "Importado",
-      "imagen": "img/productos/carrito-3en1.jpg"
-    },
-    {
-      "id": "CA-038",
-      "slug": "moto-infantil",
-      "nombre": "Moto montable infantil",
-      "descripcion": "Llantas anchas, plástico resistente",
-      "precio": 39.9,
-      "precioAntes": null,
-      "seccion": "hogar",
-      "categoria": "Juguetes",
-      "marca": "Plástico nacional",
-      "imagen": "img/productos/moto-infantil.jpg"
     }
   ],
   "promociones": [
