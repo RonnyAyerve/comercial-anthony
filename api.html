@@ -32,21 +32,35 @@
     </nav>
   </header>
 
-  <!-- API: feriados de Ecuador desde Nager.Date -->
+  <!-- API: tipo de cambio desde ExchangeRate-API -->
   <section>
-    <h2>Consumo de API: feriados en Ecuador</h2>
-    <p>Esta sección consume la API pública <a href="https://date.nager.at" target="_blank">Nager.Date</a>, que devuelve los feriados nacionales en formato JSON. En los feriados nuestro horario puede cambiar; consúltanos por WhatsApp antes de venir.</p>
-    <p>Los productos de nuestra tienda se cargan desde un archivo JSON propio: <a href="data/productos.json" target="_blank">data/productos.json</a>.</p>
-    <div class="botones-api">
-      <button onclick="cargarFeriados(2026)">Feriados 2026</button>
-      <button onclick="cargarFeriados(2027)">Feriados 2027</button>
+    <h2>Consumo de API: precios en otras monedas</h2>
+    <p>Esta sección consume la API pública <a href="https://www.exchangerate-api.com/docs/free" target="_blank">ExchangeRate-API</a>, que devuelve el tipo de cambio del dólar en formato JSON. Así nuestros clientes de otros países pueden ver los precios en su moneda.</p>
+    <p>Los precios en dólares se leen de nuestro archivo JSON: <a href="data/productos.json" target="_blank">data/productos.json</a>.</p>
+
+    <div class="convertidor">
+      <label for="moneda">Moneda:</label>
+      <select id="moneda" onchange="mostrarPrecios()">
+        <option value="COP">Peso colombiano (COP)</option>
+        <option value="PEN">Sol peruano (PEN)</option>
+        <option value="EUR">Euro (EUR)</option>
+        <option value="MXN">Peso mexicano (MXN)</option>
+        <option value="CLP">Peso chileno (CLP)</option>
+        <option value="ARS">Peso argentino (ARS)</option>
+        <option value="BRL">Real brasileño (BRL)</option>
+      </select>
+
+      <label for="monto">Convertir $</label>
+      <input type="number" id="monto" value="10" min="0" oninput="mostrarPrecios()">
+      <span id="resultado"></span>
     </div>
+
     <p id="estado-api"></p>
-    <table class="tabla-feriados">
+    <table class="tabla-precios">
       <thead>
-        <tr><th>Fecha</th><th>Feriado</th><th>Estado</th></tr>
+        <tr><th>Producto</th><th>Precio (USD)</th><th id="titulo-moneda">Precio</th></tr>
       </thead>
-      <tbody id="lista-feriados"></tbody>
+      <tbody id="lista-precios"></tbody>
     </table>
   </section>
 

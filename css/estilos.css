@@ -259,27 +259,54 @@ section h3 {
 .messenger { background-color: #0084ff; }
 .whatsapp { background-color: #25d366; }
 
-/* Tabla de feriados (API) */
-.tabla-feriados {
+/* Convertidor de monedas (API) */
+.convertidor {
+  background-color: #eef2ff;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 15px 0;
+}
+
+.convertidor select,
+.convertidor input {
+  padding: 8px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin: 5px 15px 5px 5px;
+}
+
+.convertidor input {
+  width: 100px;
+}
+
+#resultado {
+  font-weight: bold;
+  color: #16a34a;
+  font-size: 18px;
+}
+
+/* Tabla de precios (API) */
+.tabla-precios {
   width: 100%;
   border-collapse: collapse;
   margin-top: 10px;
 }
 
-.tabla-feriados th {
+.tabla-precios th {
   background-color: #1e3a8a;
   color: white;
   padding: 10px;
   text-align: left;
 }
 
-.tabla-feriados td {
+.tabla-precios td {
   padding: 10px;
   border-bottom: 1px solid #ddd;
 }
 
-.tabla-feriados tr.pasado {
-  color: #999;
+.tabla-precios tr:nth-child(even) {
+  background-color: #f9fafb;
 }
 
 /* Promociones */

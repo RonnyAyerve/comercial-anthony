@@ -12,11 +12,11 @@ Estructura (una página HTML por cada opción del menú)
   promociones.html        Promociones, dirección con Google Maps y redes sociales
   historia.html           Historia de la tienda con la foto del dueño
   opiniones.html          Opiniones de clientes (nombre, foto y comentario)
-  api.html                Consumo de la API pública Nager.Date (feriados de Ecuador)
+  api.html                Consumo de la API pública ExchangeRate-API (precios en otras monedas)
   css/estilos.css         Un solo archivo de estilos para todas las páginas
   js/productos.js         Lee data/productos.json y muestra los productos
   js/opiniones.js         Lee data/opiniones.json y muestra las opiniones
-  js/api.js               Consume la API de feriados Nager.Date
+  js/api.js               Consume ExchangeRate-API y convierte los precios del JSON
   data/productos.json     Productos, precios y categorías (archivo JSON propio)
   data/opiniones.json     Opiniones de clientes
   img/                    Fotos tomadas del Facebook del local (local, productos, afiches), foto del dueño y avatares de clientes
@@ -26,7 +26,7 @@ Requisitos de la tarea
   2. Menú con productos clasificados ....... Productos > Artículos de Hogar / Artículos de Librería (tarjetas con foto, descripción y precio)
   3. Historia con foto del dueño ........... historia.html
   4. Promociones, Google Maps y 3 redes .... promociones.html: Facebook, Messenger y WhatsApp (y mapa también en index.html)
-  5. Enlace y consumo de API / JSON ........ api.html (Nager.Date, feriados de Ecuador) + data/productos.json
+  5. Enlace y consumo de API / JSON ........ api.html (ExchangeRate-API, precios en otras monedas) + data/productos.json
   6-7. Opiniones con nombre, foto y comentario ... opiniones.html
 
 Pendiente de completar
