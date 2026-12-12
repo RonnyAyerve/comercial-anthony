@@ -6,7 +6,7 @@
   <title>Comercial Anthony</title>
   <link rel="icon" href="img/logo.jpg">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="css/estilos.css?v=2">
+  <link rel="stylesheet" href="css/estilos.css?v=3">
 </head>
 <body>
 
@@ -23,7 +23,8 @@
       <a href="#promociones">Promociones</a>
       <a href="#historia">Historia</a>
       <a href="#opiniones">Opiniones</a>
-      <a href="data/productos.json" target="_blank">API / JSON</a>
+      <a href="#api">API</a>
+      <a href="data/productos.json" target="_blank">JSON</a>
     </nav>
   </header>
 
@@ -49,13 +50,13 @@
   <!-- PRODUCTOS DE HOGAR -->
   <section id="hogar">
     <h2>Artículos de Hogar</h2>
-    <div class="productos" id="lista-hogar"></div>
+    <div id="lista-hogar"></div>
   </section>
 
   <!-- PRODUCTOS DE LIBRERÍA -->
   <section id="libreria">
     <h2>Artículos de Librería y Oficina</h2>
-    <div class="productos" id="lista-libreria"></div>
+    <div id="lista-libreria"></div>
   </section>
 
   <!-- PROMOCIONES -->
@@ -67,6 +68,19 @@
     </div>
     <h3>Productos en oferta</h3>
     <div class="productos" id="lista-ofertas"></div>
+  </section>
+
+  <!-- API: productos de cocina y hogar desde DummyJSON -->
+  <section id="api">
+    <h2>Más artículos de cocina y hogar (API)</h2>
+    <p>Esta sección consume la API pública <a href="https://dummyjson.com/docs/products" target="_blank">DummyJSON</a>, que devuelve productos en formato JSON. Son artículos de muestra de proveedores que podemos pedir bajo encargo.</p>
+    <div class="botones-api">
+      <button onclick="cargarApi('kitchen-accessories')">Accesorios de cocina</button>
+      <button onclick="cargarApi('home-decoration')">Decoración del hogar</button>
+      <button onclick="cargarApi('furniture')">Muebles</button>
+    </div>
+    <p id="estado-api"></p>
+    <div class="productos" id="lista-api"></div>
   </section>
 
   <!-- HISTORIA -->
@@ -101,6 +115,6 @@
     <p class="copy">© 2026 Comercial Anthony - Santa Clara, Pastaza</p>
   </footer>
 
-  <script src="js/app.js?v=2"></script>
+  <script src="js/app.js?v=3"></script>
 </body>
 </html>

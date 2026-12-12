@@ -15,10 +15,10 @@ Estructura
 
 Requisitos de la tarea
   1. Carátula de la tienda ................ Inicio: foto del local y ubicación (Google Maps)
-  2. Menú y productos por categoría ....... Artículos de Hogar / Librería y Oficina (tarjetas con foto, descripción y precio)
+  2. Menú y productos clasificados ........ Hogar (Cocina, Muebles, Electrodomésticos, Aseo) y Librería (Cuadernos, Útiles, Oficina, Mandiles), tarjetas con foto, descripción y precio
   3. Historia con foto del dueño ......... sección Historia
   4. Promociones, Google Maps y redes .... Promociones / mapa en Inicio / íconos Facebook, Instagram, WhatsApp
-  5. Consumo de JSON ..................... data/productos.json y data/opiniones.json (enlace "API / JSON" en el menú)
+  5. API y JSON .......................... API pública DummyJSON (sección "API") + data/productos.json y data/opiniones.json
   6-7. Opiniones con nombre, foto y comentario ... sección Opiniones
 
 Pendiente de completar

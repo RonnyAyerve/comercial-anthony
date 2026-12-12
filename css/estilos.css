@@ -6,6 +6,10 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   font-family: Arial, Helvetica, sans-serif;
   background-color: #f4f4f4;
@@ -57,6 +61,7 @@ section {
   padding: 20px;
   background-color: white;
   border-radius: 8px;
+  scroll-margin-top: 110px; /* para que el menú fijo no tape el título */
 }
 
 section h2 {
@@ -157,6 +162,36 @@ section h3 {
   padding: 8px;
   margin: 10px;
   border-radius: 5px;
+}
+
+/* Subcategorías */
+.subtitulo {
+  color: #1e3a8a;
+  background-color: #eef2ff;
+  padding: 6px 10px;
+  border-radius: 5px;
+  margin: 20px 0 10px;
+}
+
+/* Sección API */
+.botones-api {
+  margin: 15px 0;
+}
+
+.botones-api button {
+  background-color: #1e3a8a;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin: 5px 5px 5px 0;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.botones-api button:hover {
+  background-color: #facc15;
+  color: #1e3a8a;
 }
 
 /* Promociones */

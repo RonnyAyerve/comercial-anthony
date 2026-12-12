@@ -21,27 +21,41 @@ function crearTarjeta(producto) {
   `;
 }
 
+// Agrupa los productos de una sección por categoría (Cocina, Aseo, Cuadernos...)
+function mostrarPorCategoria(productos, seccion) {
+  let categorias = [];
+  productos.forEach(producto => {
+    if (producto.seccion === seccion && !categorias.includes(producto.categoria)) {
+      categorias.push(producto.categoria);
+    }
+  });
+
+  let html = "";
+  categorias.forEach(categoria => {
+    html += `<h3 class="subtitulo">${categoria}</h3><div class="productos">`;
+    productos.forEach(producto => {
+      if (producto.seccion === seccion && producto.categoria === categoria) {
+        html += crearTarjeta(producto);
+      }
+    });
+    html += "</div>";
+  });
+  return html;
+}
+
 // Consumo del archivo JSON de productos
 fetch("data/productos.json")
   .then(respuesta => respuesta.json())
   .then(datos => {
-    let hogar = "";
-    let libreria = "";
-    let ofertas = "";
+    document.getElementById("lista-hogar").innerHTML = mostrarPorCategoria(datos.productos, "hogar");
+    document.getElementById("lista-libreria").innerHTML = mostrarPorCategoria(datos.productos, "libreria");
 
+    let ofertas = "";
     datos.productos.forEach(producto => {
-      if (producto.seccion === "hogar") {
-        hogar += crearTarjeta(producto);
-      } else {
-        libreria += crearTarjeta(producto);
-      }
       if (producto.precioAntes) {
         ofertas += crearTarjeta(producto);
       }
     });
-
-    document.getElementById("lista-hogar").innerHTML = hogar;
-    document.getElementById("lista-libreria").innerHTML = libreria;
     document.getElementById("lista-ofertas").innerHTML = ofertas;
   })
   .catch(error => {
@@ -67,3 +81,34 @@ fetch("data/opiniones.json")
     document.getElementById("lista-opiniones").innerHTML = html;
   })
   .catch(error => console.log("Error al cargar opiniones:", error));
+
+// Consumo de la API pública DummyJSON (productos de cocina y hogar)
+function cargarApi(categoria) {
+  document.getElementById("estado-api").textContent = "Cargando productos desde la API...";
+  document.getElementById("lista-api").innerHTML = "";
+
+  fetch("https://dummyjson.com/products/category/" + categoria)
+    .then(respuesta => respuesta.json())
+    .then(datos => {
+      let html = "";
+      datos.products.forEach(producto => {
+        html += `
+          <div class="tarjeta">
+            <img src="${producto.thumbnail}" alt="${producto.title}">
+            <h4>${producto.title}</h4>
+            <p>Marca: ${producto.brand || "Genérica"}</p>
+            <div class="precio">$${producto.price.toFixed(2)}</div>
+          </div>
+        `;
+      });
+      document.getElementById("estado-api").textContent = datos.products.length + " productos encontrados en la API.";
+      document.getElementById("lista-api").innerHTML = html;
+    })
+    .catch(error => {
+      console.log("Error con la API:", error);
+      document.getElementById("estado-api").textContent = "No se pudo conectar con la API. Revisa tu conexión a internet.";
+    });
+}
+
+// Al abrir la página se cargan los accesorios de cocina
+cargarApi("kitchen-accessories");
