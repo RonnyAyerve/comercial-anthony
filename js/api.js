@@ -12,9 +12,9 @@ function cargarApi(categoria) {
       datos.products.forEach(producto => {
         html += `
           <div class="tarjeta">
-            <img src="${producto.thumbnail}" alt="${producto.title}">
             <h4>${producto.title}</h4>
             <p>Marca: ${producto.brand || "Genérica"}</p>
+            <p>Calificación: ${producto.rating} ★ · Stock: ${producto.stock}</p>
             <div class="precio">$${producto.price.toFixed(2)}</div>
           </div>
         `;

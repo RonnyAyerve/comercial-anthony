@@ -7,7 +7,7 @@ Cómo abrirla
 
 Estructura (una página HTML por cada opción del menú)
   index.html              Inicio: carátula con foto del local, ubicación (Google Maps) y productos destacados
-  hogar.html              Productos de hogar clasificados: Cocina, Muebles y organización, Electrodomésticos, Aseo y limpieza
+  hogar.html              Productos de hogar clasificados: Cocina, Muebles y organización, Electrodomésticos
   libreria.html           Productos de librería clasificados: Cuadernos, Útiles escolares, Oficina, Mandiles
   promociones.html        Promociones, dirección con Google Maps y redes sociales
   historia.html           Historia de la tienda con la foto del dueño
@@ -19,7 +19,7 @@ Estructura (una página HTML por cada opción del menú)
   js/api.js               Consume la API DummyJSON
   data/productos.json     Productos, precios y categorías (archivo JSON propio)
   data/opiniones.json     Opiniones de clientes
-  img/                    Logo, foto del local, productos y afiches
+  img/                    Fotos tomadas del Facebook del local (local, productos, afiches), foto del dueño y avatares de clientes
 
 Requisitos de la tarea
   1. Index con la carátula de la tienda .... index.html

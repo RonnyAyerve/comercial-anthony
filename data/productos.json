@@ -328,66 +328,6 @@
       "categoria": "Electrodomésticos",
       "marca": "Oster",
       "imagen": "img/productos/plancha-oster.jpg"
-    },
-    {
-      "id": "CA-032",
-      "slug": "papel-bouquet",
-      "nombre": "Papel higiénico Bouquet",
-      "descripcion": "Rollo institucional doble hoja",
-      "precio": 2.1,
-      "precioAntes": null,
-      "seccion": "hogar",
-      "categoria": "Aseo y limpieza",
-      "marca": "Bouquet",
-      "imagen": "img/productos/papel-bouquet.jpg"
-    },
-    {
-      "id": "CA-033",
-      "slug": "alcohol-gel-sani",
-      "nombre": "Alcohol en gel Sani 245 ml",
-      "descripcion": "Elimina el 99,99 % de bacterias",
-      "precio": 2.5,
-      "precioAntes": null,
-      "seccion": "hogar",
-      "categoria": "Aseo y limpieza",
-      "marca": "Sani",
-      "imagen": "img/productos/alcohol-gel-sani.jpg"
-    },
-    {
-      "id": "CA-034",
-      "slug": "alcohol-weir",
-      "nombre": "Alcohol antiséptico Weir",
-      "descripcion": "Spray de uso externo",
-      "precio": 3.25,
-      "precioAntes": null,
-      "seccion": "hogar",
-      "categoria": "Aseo y limpieza",
-      "marca": "Weir",
-      "imagen": "img/productos/alcohol-weir.jpg"
-    },
-    {
-      "id": "CA-035",
-      "slug": "jabon-jolly",
-      "nombre": "Jabón líquido Jolly Floral 500 ml",
-      "descripcion": "Contra bacterias, mayor humectación",
-      "precio": 3.4,
-      "precioAntes": null,
-      "seccion": "hogar",
-      "categoria": "Aseo y limpieza",
-      "marca": "Jolly",
-      "imagen": "img/productos/jabon-jolly.jpg"
-    },
-    {
-      "id": "CA-036",
-      "slug": "atomizador",
-      "nombre": "Atomizador plástico",
-      "descripcion": "Rociador de 500 ml para limpieza o plantas",
-      "precio": 1.8,
-      "precioAntes": null,
-      "seccion": "hogar",
-      "categoria": "Aseo y limpieza",
-      "marca": "Varias",
-      "imagen": "img/productos/atomizador.jpg"
     }
   ],
   "promociones": [

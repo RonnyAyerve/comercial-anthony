@@ -22,7 +22,7 @@ function crearTarjeta(producto) {
   `;
 }
 
-// Agrupa los productos de una sección por categoría (Cocina, Aseo, Cuadernos...)
+// Agrupa los productos de una sección por categoría (Cocina, Electrodomésticos, Cuadernos...)
 function mostrarPorCategoria(productos, seccion) {
   let categorias = [];
   productos.forEach(producto => {
