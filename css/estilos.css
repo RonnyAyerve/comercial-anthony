@@ -124,6 +124,18 @@ section h3 {
   flex: 1;
 }
 
+/* En el Inicio la ubicación va debajo de la foto del local */
+.inicio-contenido.vertical {
+  flex-direction: column;
+  align-items: center;
+}
+
+.inicio-contenido.vertical .foto-local,
+.inicio-contenido.vertical .ubicacion {
+  width: 100%;
+  max-width: 800px;
+}
+
 .foto-local img {
   width: 100%;
   border-radius: 8px;
