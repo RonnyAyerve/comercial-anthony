@@ -257,23 +257,12 @@ section h3 {
   margin: 15px 0;
 }
 
-.convertidor select,
-.convertidor input {
+.convertidor select {
   padding: 8px;
   font-size: 15px;
   border: 1px solid #ccc;
   border-radius: 5px;
   margin: 5px 15px 5px 5px;
-}
-
-.convertidor input {
-  width: 100px;
-}
-
-#resultado {
-  font-weight: bold;
-  color: #16a34a;
-  font-size: 18px;
 }
 
 /* Tabla de precios (API) */

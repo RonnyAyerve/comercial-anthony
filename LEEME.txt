@@ -6,19 +6,18 @@ Cómo abrirla
 - Publicado en: https://ronnyayerve.github.io/comercial-anthony/
 
 Estructura (una página HTML por cada opción del menú)
+Los productos, promociones, historia y opiniones están escritos en HTML y CSS.
+El JavaScript solo se usa para consumir el JSON y la API (js/api.js).
   index.html              Inicio: carátula con foto del local, ubicación (Google Maps) y productos destacados
   hogar.html              Productos de hogar clasificados: Cocina, Muebles y organización, Electrodomésticos, Jardín
   libreria.html           Productos de librería clasificados: Cuadernos, Útiles escolares, Mochilas, Oficina, Mandiles
   promociones.html        Promociones, dirección con Google Maps y redes sociales
   historia.html           Historia de la tienda con la foto del dueño
-  opiniones.html          Opiniones de clientes (nombre, foto y comentario)
+  opiniones.html          Opiniones de clientes (nombre, foto y comentario), escritas en HTML
   api.html                Consumo de la API pública ExchangeRate-API (precios en otras monedas)
   css/estilos.css         Un solo archivo de estilos para todas las páginas
-  js/productos.js         Lee data/productos.json y muestra los productos
-  js/opiniones.js         Lee data/opiniones.json y muestra las opiniones
-  js/api.js               Consume ExchangeRate-API y convierte los precios del JSON
+  js/api.js               ÚNICO archivo JavaScript: consume data/productos.json y la API ExchangeRate-API
   data/productos.json     Productos, precios y categorías (archivo JSON propio)
-  data/opiniones.json     Opiniones de clientes
   img/                    Fotos tomadas del Facebook del local (local, productos, afiches), foto del dueño y avatares de clientes
 
 Requisitos de la tarea
@@ -26,9 +25,9 @@ Requisitos de la tarea
   2. Menú con productos clasificados ....... Productos > Artículos de Hogar / Artículos de Librería (tarjetas con foto, descripción y precio)
   3. Historia con foto del dueño ........... historia.html
   4. Promociones, Google Maps y 3 redes .... promociones.html: Facebook, Messenger y WhatsApp (y mapa también en index.html)
-  5. Enlace y consumo de API / JSON ........ api.html (ExchangeRate-API, precios en otras monedas) + data/productos.json
+  5. Enlace y consumo de API / JSON ........ api.html: js/api.js lee data/productos.json y la API ExchangeRate-API
   6-7. Opiniones con nombre, foto y comentario ... opiniones.html
 
 Pendiente de completar
-- Precios: son referenciales; se cambian en data/productos.json.
+- Precios: son referenciales; se cambian en las páginas HTML (hogar, librería, promociones, inicio) y en data/productos.json.
 - Historia: revisar y corregir el texto con los datos reales en historia.html.

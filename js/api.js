@@ -1,56 +1,47 @@
-// api.js - Consumo de la API pública ExchangeRate-API (tipo de cambio del dólar)
+// api.js - Único archivo JavaScript del sitio.
+// Solo consume el archivo JSON de productos y la API de tipo de cambio (ExchangeRate-API).
 // Se usa en: api.html
 
-let tasas = {};      // tipos de cambio que devuelve la API
-let productos = [];  // productos de la tienda (desde el JSON)
+let productos = [];  // datos del archivo JSON
+let tasas = {};      // datos de la API
 
-// 1. Consumo de la API de tipo de cambio
-fetch("https://open.er-api.com/v6/latest/USD")
-  .then(respuesta => respuesta.json())
-  .then(datos => {
-    tasas = datos.rates;
-    document.getElementById("estado-api").textContent =
-      "Tipo de cambio actualizado: " + datos.time_last_update_utc.slice(0, 16);
-    mostrarPrecios();
-  })
-  .catch(error => {
-    console.log("Error con la API:", error);
-    document.getElementById("estado-api").textContent = "No se pudo conectar con la API. Revisa tu conexión a internet.";
-  });
-
-// 2. Lectura de los productos desde el archivo JSON
-fetch("data/productos.json?v=6")
+// 1. Consumo del archivo JSON
+fetch("data/productos.json")
   .then(respuesta => respuesta.json())
   .then(datos => {
     productos = datos.productos;
     mostrarPrecios();
+  })
+  .catch(error => console.log("Error al leer el JSON:", error));
+
+// 2. Consumo de la API
+fetch("https://open.er-api.com/v6/latest/USD")
+  .then(respuesta => respuesta.json())
+  .then(datos => {
+    tasas = datos.rates;
+    document.getElementById("estado-api").textContent = "Tipo de cambio actualizado: " + datos.time_last_update_utc.slice(0, 16);
+    mostrarPrecios();
+  })
+  .catch(error => {
+    console.log("Error con la API:", error);
+    document.getElementById("estado-api").textContent = "No se pudo conectar con la API.";
   });
 
-// 3. Muestra los precios convertidos a la moneda elegida
+// 3. Muestra en la tabla los datos del JSON con el tipo de cambio de la API
 function mostrarPrecios() {
   let moneda = document.getElementById("moneda").value;
   let tasa = tasas[moneda];
-  if (!tasa || productos.length === 0) {
-    return; // todavía no llegan los datos
-  }
+  if (!tasa || productos.length === 0) return;
 
-  // Calculadora
-  let monto = Number(document.getElementById("monto").value);
-  document.getElementById("resultado").textContent =
-    "= " + (monto * tasa).toLocaleString("es-EC", { maximumFractionDigits: 2 }) + " " + moneda;
-
-  // Tabla de productos
   document.getElementById("titulo-moneda").textContent = "Precio (" + moneda + ")";
-  let html = "";
+  let filas = "";
   productos.forEach(producto => {
-    let convertido = producto.precio * tasa;
-    html += `
+    filas += `
       <tr>
         <td>${producto.nombre}</td>
         <td>$${producto.precio.toFixed(2)}</td>
-        <td>${convertido.toLocaleString("es-EC", { maximumFractionDigits: 2 })} ${moneda}</td>
-      </tr>
-    `;
+        <td>${(producto.precio * tasa).toFixed(2)} ${moneda}</td>
+      </tr>`;
   });
-  document.getElementById("lista-precios").innerHTML = html;
+  document.getElementById("lista-precios").innerHTML = filas;
 }
