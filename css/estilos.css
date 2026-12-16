@@ -112,6 +112,73 @@ section h3 {
   margin: 15px 0 10px;
 }
 
+/* Inicio: estructura de tres columnas */
+.tres-columnas {
+  display: flex;
+  gap: 20px;
+  max-width: 1400px;
+  margin: 20px auto;
+  padding: 0 20px;
+  align-items: flex-start;
+}
+
+.central {
+  flex: 1;
+  min-width: 0;
+}
+
+.central section {
+  margin: 0 0 20px;
+}
+
+.lateral {
+  width: 230px;
+  background-color: white;
+  border-radius: 8px;
+  padding: 15px;
+  position: sticky;
+  top: 110px;
+}
+
+.lateral h3 {
+  color: #1e3a8a;
+  font-size: 17px;
+  margin: 10px 0;
+}
+
+.lateral p {
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+.lateral .aviso {
+  background-color: #fef9c3;
+  border-radius: 5px;
+  padding: 8px;
+  font-size: 14px;
+}
+
+.lateral img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.ver-ofertas {
+  display: block;
+  text-align: center;
+  background-color: #1e3a8a;
+  color: white;
+  text-decoration: none;
+  padding: 8px;
+  border-radius: 5px;
+}
+
+.ver-ofertas:hover {
+  background-color: #facc15;
+  color: #1e3a8a;
+}
+
 /* Inicio */
 .inicio-contenido {
   display: flex;
@@ -394,6 +461,18 @@ footer p {
 }
 
 /* Celulares */
+@media (max-width: 1000px) {
+  .tres-columnas {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .lateral {
+    width: 100%;
+    position: static;
+  }
+}
+
 @media (max-width: 700px) {
   .inicio-contenido,
   .historia-contenido,

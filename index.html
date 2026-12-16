@@ -6,7 +6,7 @@
   <title>Inicio - Comercial Anthony</title>
   <link rel="icon" href="img/logo.jpg">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="css/estilos.css?v=12">
+  <link rel="stylesheet" href="css/estilos.css?v=13">
 </head>
 <body>
 
@@ -32,55 +32,80 @@
     </nav>
   </header>
 
-  <!-- INICIO: carátula con la foto del local y la ubicación -->
-  <section>
-    <h2>Bienvenidos a Comercial Anthony</h2>
-    <p>Útiles escolares, papelería, suministros de oficina y artículos para el hogar en Santa Clara, Pastaza.</p>
-    <div class="inicio-contenido vertical">
-      <div class="foto-local">
-        <img src="img/portada.jpg" alt="Foto del local Comercial Anthony">
-      </div>
-      <div class="ubicacion">
-        <h3><i class="fa-solid fa-location-dot"></i> Ubicación</h3>
-        <p>Calle Llanganates y Cerro Cascabel, detrás del Coliseo Municipal, Santa Clara - Pastaza</p>
-        <iframe src="https://www.google.com/maps?q=-1.2661407,-77.8896266&z=17&output=embed" loading="lazy" title="Mapa de Comercial Anthony"></iframe>
-        <p><b>Horario:</b> Lunes a sábado 8:00 a 20:00 · Domingo 9:00 a 14:00</p>
-        <p><b>Teléfono:</b> 098 456 3591</p>
-      </div>
-    </div>
-  </section>
+  <!-- ESTRUCTURA DE TRES COLUMNAS: horarios | contenido principal | propagandas -->
+  <div class="tres-columnas">
 
-  <!-- PRODUCTOS DESTACADOS -->
-  <section>
-    <h2>Productos destacados</h2>
-    <div class="productos">
-      <div class="tarjeta">
-        <img src="img/productos/cuadernos.jpg" alt="Cuadernos universitarios">
-        <h4>Cuadernos universitarios</h4>
-        <p>Tapa dura con diseños juveniles · 100 hojas cuadros o líneas</p>
-        <div class="precio">$2.50</div>
+    <!-- COLUMNA IZQUIERDA: horarios de atención -->
+    <aside class="lateral">
+      <h3><i class="fa-regular fa-clock"></i> Horarios de atención</h3>
+      <p><b>Lunes a sábado</b><br>8:00 a 20:00</p>
+      <p><b>Domingo</b><br>9:00 a 14:00</p>
+      <p class="aviso"><b>Temporada escolar:</b><br>lunes a domingo de 7:00 a 19:00, sin cerrar al mediodía.</p>
+      <h3><i class="fa-solid fa-phone"></i> Contacto</h3>
+      <p>098 456 3591<br>javiadu@hotmail.com</p>
+    </aside>
+
+    <!-- COLUMNA CENTRAL: contenido principal -->
+    <main class="central">
+    <!-- INICIO: carátula con la foto del local y la ubicación -->
+    <section>
+      <h2>Bienvenidos a Comercial Anthony</h2>
+      <p>Útiles escolares, papelería, suministros de oficina y artículos para el hogar en Santa Clara, Pastaza.</p>
+      <div class="inicio-contenido vertical">
+        <div class="foto-local">
+          <img src="img/portada.jpg" alt="Foto del local Comercial Anthony">
+        </div>
+        <div class="ubicacion">
+          <h3><i class="fa-solid fa-location-dot"></i> Ubicación</h3>
+          <p>Calle Llanganates y Cerro Cascabel, detrás del Coliseo Municipal, Santa Clara - Pastaza</p>
+          <iframe src="https://www.google.com/maps?q=-1.2661407,-77.8896266&z=17&output=embed" loading="lazy" title="Mapa de Comercial Anthony"></iframe>
+          <p><b>Teléfono:</b> 098 456 3591</p>
+        </div>
       </div>
-      <div class="tarjeta">
-        <img src="img/productos/colores-pelikan-norma.jpg" alt="Combo colores Pelikan + Norma">
-        <h4>Combo colores Pelikan + Norma</h4>
-        <p>Plumones Colorella x12, lápices doble punta x12 con sacapuntas</p>
-        <div class="precio">$6.75 <span class="precio-antes">$8.00</span></div>
+    </section>
+
+    <!-- PRODUCTOS DESTACADOS -->
+    <section>
+      <h2>Productos destacados</h2>
+      <div class="productos">
+        <div class="tarjeta">
+          <img src="img/productos/cuadernos.jpg" alt="Cuadernos universitarios">
+          <h4>Cuadernos universitarios</h4>
+          <p>Tapa dura con diseños juveniles · 100 hojas cuadros o líneas</p>
+          <div class="precio">$2.50</div>
+        </div>
+        <div class="tarjeta">
+          <img src="img/productos/colores-pelikan-norma.jpg" alt="Combo colores Pelikan + Norma">
+          <h4>Combo colores Pelikan + Norma</h4>
+          <p>Plumones Colorella x12, lápices doble punta x12 con sacapuntas</p>
+          <div class="precio">$6.75 <span class="precio-antes">$8.00</span></div>
+        </div>
+        <div class="tarjeta">
+          <img src="img/productos/ollas-antiadherentes.jpg" alt="Juego de ollas antiadherentes">
+          <h4>Juego de ollas antiadherentes</h4>
+          <p>4 ollas con tapa de vidrio · aluminio</p>
+          <div class="precio">$45.00 <span class="precio-antes">$52.00</span></div>
+        </div>
+        <div class="tarjeta">
+          <img src="img/productos/plancha-oster.jpg" alt="Plancha a vapor Oster">
+          <h4>Plancha a vapor Oster</h4>
+          <p>Eficiente y compacta, control de temperatura</p>
+          <div class="precio">$29.90 <span class="precio-antes">$34.90</span></div>
+        </div>
       </div>
-      <div class="tarjeta">
-        <img src="img/productos/ollas-antiadherentes.jpg" alt="Juego de ollas antiadherentes">
-        <h4>Juego de ollas antiadherentes</h4>
-        <p>4 ollas con tapa de vidrio · aluminio</p>
-        <div class="precio">$45.00 <span class="precio-antes">$52.00</span></div>
-      </div>
-      <div class="tarjeta">
-        <img src="img/productos/plancha-oster.jpg" alt="Plancha a vapor Oster">
-        <h4>Plancha a vapor Oster</h4>
-        <p>Eficiente y compacta, control de temperatura</p>
-        <div class="precio">$29.90 <span class="precio-antes">$34.90</span></div>
-      </div>
-    </div>
-    <p class="ver-mas"><a href="hogar.html">Ver artículos de hogar</a> · <a href="libreria.html">Ver artículos de librería</a></p>
-  </section>
+      <p class="ver-mas"><a href="hogar.html">Ver artículos de hogar</a> · <a href="libreria.html">Ver artículos de librería</a></p>
+    </section>
+    </main>
+
+    <!-- COLUMNA DERECHA: propagandas -->
+    <aside class="lateral">
+      <h3><i class="fa-solid fa-bullhorn"></i> Promociones</h3>
+      <a href="promociones.html"><img src="img/promos/promo-inicio-clases.jpg" alt="Propaganda de inicio de clases"></a>
+      <a href="promociones.html"><img src="img/promos/promo-horario.jpg" alt="Propaganda de horario extendido"></a>
+      <a class="ver-ofertas" href="promociones.html">Ver todas las ofertas</a>
+    </aside>
+
+  </div>
 
   <!-- PIE DE PÁGINA -->
   <footer>
