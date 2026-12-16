@@ -8,16 +8,12 @@ function crearTarjeta(producto) {
     precioAntes = `<span class="precio-antes">$${producto.precioAntes.toFixed(2)}</span>`;
   }
 
-  let mensaje = "Hola, quisiera información sobre: " + producto.nombre;
-  let enlace = "https://wa.me/593984563591?text=" + encodeURIComponent(mensaje);
-
   return `
     <div class="tarjeta">
       <img src="${producto.imagen}" alt="${producto.nombre}">
       <h4>${producto.nombre}</h4>
       <p>${producto.descripcion}</p>
       <div class="precio">$${producto.precio.toFixed(2)} ${precioAntes}</div>
-      <a href="${enlace}" target="_blank">Consultar</a>
     </div>
   `;
 }
