@@ -23,6 +23,7 @@ header {
   padding: 10px 20px;
   position: sticky;
   top: 0;
+  z-index: 100;
 }
 
 .logo {
@@ -387,8 +388,9 @@ section h3 {
 }
 
 .historia-contenido img {
-  width: 250px;
+  width: 300px;
   height: 300px;
+  flex-shrink: 0;
   object-fit: cover;
   border-radius: 8px;
 }
