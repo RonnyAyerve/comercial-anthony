@@ -24,7 +24,7 @@ Requisitos de la tarea
   1. Index con la carátula de la tienda .... index.html
   2. Menú con productos clasificados ....... Productos > Artículos de Hogar / Artículos de Librería (tarjetas con foto, descripción y precio)
   3. Historia con foto del dueño ........... historia.html
-  4. Promociones, Google Maps y 3 redes .... promociones.html: Facebook, Messenger y WhatsApp (y mapa también en index.html)
+  4. Promociones, Google Maps y 3 redes .... promociones.html: Facebook, TikTok y WhatsApp (y mapa también en index.html)
   5. Enlace y consumo de API / JSON ........ api.html: js/api.js lee data/productos.json y la API ExchangeRate-API
   6-7. Opiniones con nombre, foto y comentario ... opiniones.html
 
