@@ -14,7 +14,7 @@ El JavaScript solo se usa para consumir el JSON y la API (js/api.js).
   promociones.html        Promociones, dirección con Google Maps y redes sociales
   historia.html           Historia de la tienda con la foto del dueño
   opiniones.html          Opiniones de clientes (nombre, foto y comentario), escritas en HTML
-  api.html                Consumo de la API pública ExchangeRate-API (precios en otras monedas)
+  api.html                Conversor de precios (menú): consumo de la API pública ExchangeRate-API (precios en otras monedas)
   css/estilos.css         Un solo archivo de estilos para todas las páginas
   js/api.js               ÚNICO archivo JavaScript: consume data/productos.json y la API ExchangeRate-API
   data/productos.json     Productos, precios y categorías (archivo JSON propio)
